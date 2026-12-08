@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spread operator</title>
+  <script> 
+//spread(...) opertaor with Array
+let number = [1,2,4]
+console.log(number)
+let number1 = [6,8,19]
+console.log(number1)
+let numberspread = [...number]
+console.log(numberspread)
+
+//spread operator with object
+let obj = new Object()
+obj.name = "Subasish";
+obj.age = 30;
+console.log(obj)
+let newobj = {...obj}
+newobj.name = "Subasish Samal";
+console.log(newobj)
+let newobjupdate = {...newobj,name:"Madhavendar"}
+console.log(newobjupdate)
+
+//... spread opertor in function
+function add(n1,n2,n3){
+  return n1+n2+n3
+}
+ let num = [10,20,50]
+
+ console.log(add(...num)); // spread opertor pass array as argumnet here 
+
+ //... rest oprator 
+
+ function sum(...num){
+let total = 0;
+for(let n of num){
+  total += n;
+}
+return  total;
+ }
+ console.log(sum(10,20,30))
+
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constructor</title>
+  <script> 
+  //Constructor function helps you to create new object
+  //create a blueprint of how object looks like
+  //New keyword
+function Car(brand,Model,year,color){
+  this.brand = brand;
+  this.Model = Model;
+  this.year = year;
+  this.color = color
+}
+let car1 = new Car("Mahindra","XUV 3XO",2026,"Gray"); //constructor calling
+let car2 = new Car("Mahindra","XUV 7XO",2026,"Blue");
+console.log(car1)
+console.log(typeof car1)
+console.log(car2)
+
+//Constructor inbuild method 
+function Person(fName,lName,age,isAdmin=false){
+this.fName= fName;
+this.lName = lName;
+this.age = age;
+this.isAdmin = isAdmin
+this.getFullName = function(){
+return `${this.fName} ${this.lName}`
+}
+}
+ let person1 = new Person("Subasish","Samal",32,true);
+ console.log(person1)
+  let person2 = new Person("Madhavendra",'Samal',6);
+  console.log(person2)
+  console.log(person2.getFullName());
+// spread operator can be used as argument to a function
+//when spread operator is used as parmeter or at the time of function creation its called as rest paarmeter
+//rest parameter is used at the time of creation
+//spread opeartor is used at the time of passing argument 
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

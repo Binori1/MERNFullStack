@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Array method </title>
+  <script> 
+//
+/* 
+#map is one of the array method
+#map method accept argument as an arrow function
+#1st argumnet is number, 2nd argument is going to be index
+#map method retunrs an array 
+
+*/
+const numbers =[1,2,3,4,5]
+let squares = numbers.map((num) =>{ return num * num});
+console.log(squares);
+
+const usersWithBirthYear = users.map((user) => ({
+  ...user,
+  birthYear: new Date().getFullYear() - user.age,
+}));
+console.log("Users with birth years:", usersWithBirthYear);
+
+  </script>
+</head>
+<body>
+  
+</body>
+</html>
