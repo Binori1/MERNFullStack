@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex container</title>
+  <style> 
+    .flex-container{
+      display: flex;
+      padding: 10px;
+      background-color: lightgray;
+      margin-bottom: 20px;
+      border: 2px solid black;
+      gap:10px;
+      flex-direction: column;
+    }
+    .flex-item{
+      background-color: aquamarine;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid wheat;
+    }
+    .row-reverse-flex{
+      flex-direction: column;
+    }
+
+  </style>
+</head>
+<body>
+  <section class="flex-container">
+    <div class="flex-item"> Wipe</div>
+    <div class="flex-item"> Delete</div>
+    <div class="flex-item"> Grouptag </div>
+  </section>
+
+    <section class="flex-container row-reverse-flex">
+    <div class="flex-item"> Wipe</div>
+    <div class="flex-item"> Delete</div>
+    <div class="flex-item"> Grouptag </div>
+  </section>
+  
+</body>
+</html>

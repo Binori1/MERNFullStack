@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Function </title>
+  <script> 
+//Function 
+/* 
+#Function keyword is sued to create a function
+#parmetres are something which accept the argumnet or value duing execution
+function funactionName(num1,num2);
+#paremeters are included in () parenthesis
+#To invoke or call a function, use name othe the function with parnethsis 
+ex functionname();
+*/
+/*function addNumber(num1,num2){
+  console.log(`Adding number ${num1} and ${num2}`)
+return num1+num2 ;
+}
+console.log(addNumber(5,10));
+*/
+
+//SCope of the variable 
+/*
+#Glocal scope , declare outside the function or block
+#local scope, declared inside a function
+#block scope is something writeen inside a block like if ...etc
+#Nested scope, scoep inside another scope
+*/
+/*var globalvar = "global var"
+let globallet = "global let"
+function checkglobalscope() {
+  console.log(globalvar);
+  console.log(globallet);
+}
+checkglobalscope();
+
+function localScope() {
+  let locallet ="local let"
+  var localvar = "local var"
+  console.log(globalvar);
+  console.log(globallet);
+   console.log(localScope);
+  console.log(locallet);
+}
+localScope();
+ console.log(localScope);
+  console.log(locallet);
+  */
+
+//Function declartion , expression and arrow
+/*
+#Uisng function key word
+
+*/
+//Using function keyword or hoisted or function declartaion
+/*
+function greet(name){
+  console.log(`Hello ${name}`);
+}
+greet("Subasish");
+
+//Function expression or unnamed expression , it support this keyowrd, non hoised
+const sayhello = function(name){
+  console.log(`Hello ${name}`)
+}
+
+console.log(sayhello)
+console.log(sayhello("Subasish"))
+
+//Arrow function , non hoisted, doesnot support this keyowrd
+const add = (num1,num2) => {
+return num1 + num2
+}
+console.log(add(10,10))
+
+const multiply = (n1,n2) => n1*n2;
+console.log(multiply(10,10));
+*/
+//method 
+/* 
+#when a funactuon is created inside object or as a property ists called method
+
+*/
+/*
+let car= {
+brand : "Mahindara",
+Model : "XUV 3xo",
+color : "Gray",
+mode : "AT",
+year : "2026",
+describecar : function(){
+  return `This cas is a ${this.year} ${car.Model}`
+}
+}
+
+console.log(car.describecar());
+
+let calculator = {
+add(n1,n2){
+return n1+n2
+},
+sub(n1,n2){
+return n2-n1
+}
+}
+console.log(calculator.add(30,20))
+console.log(calculator.sub(30,20))
+*/
+//This keyword
+/* 
+#This keyword refers to the object which is executing current function
+#This keyword when used in arrow function, it refer to global
+*/
+//Autoboxing - JS converts string ot number to string or number object
+/*Primitive data types also have methods */
+
+
+
+  </script>
+</head>
+<body>
+  
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Object in JS</title>
+  <script> 
+/*Object allow you to group properties, its a real time entity
+#Objects are defined inside curly braces
+#Objects are mutable
+#Access properites . notation and bracket[] notation
+objectname.properties;
+objectname["properties"]
+ */
+
+/* 
+let car= {
+brand : "Mahindara",
+Model : "XUV 3xo",
+color : "Gray",
+mode : "AT",
+"car owner" : "Subasish"
+
+}
+console.log(car);
+console.log(car.Model);
+console.log(car["car owner"]);
+
+*/
+
+
+//new object() constrtuctor to create a object
+/*let Tata = new Object();
+console.log(Tata);
+Tata.brand = "Tata"
+console.log(Tata);
+Tata.model = "Nexon";
+Tata.color = "Gray"
+console.log(Tata);
+console.log(Tata.color);
+
+*/
+
+//Mutability uisng spread opeartor 
+/*let car= {
+brand : "Mahindara",
+Model : "XUV 3xo",
+color : "Gray",
+mode : "AT",
+"car owner" : "Subasish"
+}
+console.log("Original Copy",car);
+let carcopy = car;
+carcopy.color = "Blue"
+console.log("Modified copy", carcopy);
+
+//using spread<...> operator
+let newcar = {...car};
+console.log(newcar)
+newcar.color = "Red"
+console.log("Spread operatiot", newcar)
+*/
+let car= {
+brand : "Mahindara",
+Model : "XUV 3xo",
+color : "Gray",
+mode : "AT",
+owner : {
+  name: "Subasish",
+  age :32
+}
+}
+console.log("Prinintg nested object which is name of the owner", car.owner.age);
+car.owner.age = "30"
+console.log("Prinintg nested object which is name of the owner", car.owner.age);
+
+
+  </script>
+</head>
+<body>
+  
+</body>
+</html>
