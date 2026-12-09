@@ -65,4 +65,8 @@ next function is used to call next function
 
 //http-status-code package
 
+//Open api specification and swagger to create API docs
+npm install swagger 
+npm install swagger-ui-express
+
 
