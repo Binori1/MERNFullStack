@@ -1,0 +1,9 @@
+GET http://localhost:3001/users/admin/active
+
+GET http://localhost:3001/users/admin/active?order=asc&limit=10
+
+
+POST http://localhost:3001/nodesjs/?order=asc
+
+
+PATCH http://localhost:3001/nodesjs/?order=asc

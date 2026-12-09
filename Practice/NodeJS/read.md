@@ -51,3 +51,18 @@ check on node js api website
 
 //filesystem api
 
+//Install nodemon 
+
+//Middelware
+middelware accept 3 parameter
+next function is used to call next function
+
+
+//use morgan package to log the request 
+
+//use CORS to send request from other domain
+
+
+//http-status-code package
+
+
