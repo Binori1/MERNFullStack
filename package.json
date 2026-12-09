@@ -1,0 +1,20 @@
+{
+  "name": "mernfullstack",
+  "version": "1.0.0",
+  "description": "Fullstack node JS project",
+  "homepage": "https://github.com/Binori1/MERNFullStack#readme",
+  "bugs": {
+    "url": "https://github.com/Binori1/MERNFullStack/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Binori1/MERNFullStack.git"
+  },
+  "license": "ISC",
+  "author": "Subasish",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
